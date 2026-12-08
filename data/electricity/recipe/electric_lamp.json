@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:redstone_lamp",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "electricity:electric_lamp"
+  }
+}

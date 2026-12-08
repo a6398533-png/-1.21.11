@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "electricity:block/shock_fence"
+    },
+    "powered=true": {
+      "model": "electricity:block/shock_fence_on"
+    }
+  }
+}

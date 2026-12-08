@@ -1,0 +1,16 @@
+{
+  "values": [
+    "electricity:copper_wire",
+    "electricity:power_switch",
+    "electricity:fuel_generator",
+    "electricity:hand_crank",
+    "electricity:solar_panel",
+    "electricity:wind_turbine",
+    "electricity:battery",
+    "electricity:electric_lamp",
+    "electricity:heater",
+    "electricity:siren",
+    "electricity:shock_fence",
+    "electricity:relay"
+  ]
+}

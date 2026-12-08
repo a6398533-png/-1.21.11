@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "electricity:block/siren"
+    },
+    "powered=true": {
+      "model": "electricity:block/siren_on"
+    }
+  }
+}

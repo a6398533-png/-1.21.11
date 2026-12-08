@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:lever",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "electricity:power_switch"
+  }
+}

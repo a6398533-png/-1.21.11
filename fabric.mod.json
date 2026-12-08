@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "electricity",
+  "version": "${version}",
+  "name": "Real Electricity",
+  "description": "Электричество: провода, генераторы, аккумуляторы, лампы, обогреватели и многое другое. Мощность считается в ваттах.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.electricity.ElectricityMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

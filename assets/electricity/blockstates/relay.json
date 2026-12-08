@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "electricity:block/relay"
+    },
+    "powered=true": {
+      "model": "electricity:block/relay_on"
+    }
+  }
+}

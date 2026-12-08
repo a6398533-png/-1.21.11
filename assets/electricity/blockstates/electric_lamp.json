@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "electricity:block/electric_lamp"
+    },
+    "powered=true": {
+      "model": "electricity:block/electric_lamp_on"
+    }
+  }
+}

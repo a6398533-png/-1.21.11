@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "electricity:block/heater"
+    },
+    "powered=true": {
+      "model": "electricity:block/heater_on"
+    }
+  }
+}
